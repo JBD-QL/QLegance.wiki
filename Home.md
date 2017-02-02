@@ -26,7 +26,7 @@ Once the schema is defined in the backend, you can now compose components in you
 <section ql-list='type_name | query_field_name([args])' >
   <div">
     <h3 ql-field="field_name"></h3>
-    <h3 ql-field="field_name">
+    <h3 ql-field="field_name"></h3>
     <p ql-field="field_name"></p>
   </div>
 </section>
@@ -37,14 +37,13 @@ HTML:
 ```html
 <section ql-list='project | getProjects()' id="project">
   <div">
-    <h3 ql-field="name"></h3> |
-    <h3 ql-field="company">
+    <h3 ql-field="name"></h3>
+    <h3 ql-field="company"></h3>
     <p class="description" ql-field="description"></p>
   </div>
 </section>
 ```
 GraphQL Schema:
-With the following schema in the GraphQL server:
 ``` js
 const Project = new GraphQLObjectType({
   name: 'project',
