@@ -23,8 +23,8 @@ QL.initializer('graphql_endpoint');
 Once the schema is defined in the backend, you can now compose components in your HTML to define their data needs. Using the following syntax:
 
 ```html
-<section ql-list='type_name | query_field_name([args])' >
-  <div">
+<section ql-list="type_name | query_field_name([args])" >
+  <div>
     <h3 ql-field="field_name"></h3>
     <h3 ql-field="field_name"></h3>
     <p ql-field="field_name"></p>
@@ -35,8 +35,8 @@ Ex 1:
 
 HTML:
 ```html
-<section ql-list='project | getProjects()' id="project">
-  <div">
+<section ql-list="project | getProjects" id="project">
+  <div>
     <h3 ql-field="name"></h3>
     <h3 ql-field="company"></h3>
     <p class="description" ql-field="description"></p>
